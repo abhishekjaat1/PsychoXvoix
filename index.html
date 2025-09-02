@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Void Core Services</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+      color: white;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    header {
+      padding: 60px 20px;
+      position: relative;
+    }
+
+    header img {
+      width: 140px;
+      border-radius: 50%;
+      box-shadow: 0 0 25px rgba(138,43,226,0.8);
+    }
+
+    header h1 {
+      font-size: 2.2em;
+      margin: 15px 0;
+      text-shadow: 0 0 10px purple, 0 0 20px blue, 0 0 30px cyan;
+      animation: rgbGlow 5s infinite alternate;
+    }
+
+    @keyframes rgbGlow {
+      0% { text-shadow: 0 0 10px red, 0 0 20px orange; }
+      25% { text-shadow: 0 0 10px yellow, 0 0 20px green; }
+      50% { text-shadow: 0 0 10px cyan, 0 0 20px blue; }
+      75% { text-shadow: 0 0 10px purple, 0 0 20px pink; }
+      100% { text-shadow: 0 0 10px red, 0 0 20px orange; }
+    }
+
+    .section {
+      background: transparent;
+      margin: 20px auto;
+      padding: 20px;
+      border-radius: 12px;
+      max-width: 900px;
+      border: 1px solid rgba(255,255,255,0.15);
+      box-shadow: 0 0 12px rgba(255,255,255,0.05);
+      color: white;
+    }
+
+    h2 {
+      color: white;
+      font-size: 1.5em;
+      margin-bottom: 10px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 20px;
+      background: #7289da;
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: #5b6eae;
+    }
+
+    footer {
+      margin-top: 30px;
+      padding: 10px;
+      font-size: 0.9em;
+      color: #ccc;
+    }
+
+    /* Fixed 3 Dots Menu */
+    .menu {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      display: inline-block;
+      font-size: 22px;
+      cursor: pointer;
+      user-select: none;
+      z-index: 1000;
+    }
+
+    .menu-content {
+      display: none;
+      position: absolute;
+      right: 0;
+      background: #1e1e1e;
+      min-width: 150px;
+      border-radius: 8px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.5);
+      z-index: 1001;
+    }
+
+    .menu-content a {
+      display: block;
+      color: white;
+      padding: 10px 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .menu-content a:hover {
+      background: #7289da;
+    }
+
+    .menu.show .menu-content {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <!-- Server Logo -->
+    <a href="https://discord.gg/HzxbaPgF8w" target="_blank">
+      <img src="https://cdn.discordapp.com/icons/1408751091491016840/86895d59136e91a9dd846e3323f4b8a8.png?size=1024" alt="Void Core Logo">
+    </a>
+    <h1>Void Core Services</h1>
+  </header>
+
+  <!-- Fixed 3 Dots Menu -->
+  <div class="menu">
+    <div class="dots">⋮</div>
+    <div class="menu-content">
+      <a href="#why">Why Choose U</a>
+      <a href="#info">Information</a>
+      <a href="#owner">About Owner</a>
+    </div>
+  </div>
+
+  <!-- Sections -->
+  <div class="section" id="why">
+    <h2>Why Choose U</h2>
+    <p>Void Core Services provide <b>free MCFA (lifetime)</b> and more like <b>Xbox, Steam accounts</b>.</p>
+    <p>We provide our best service and our staff are kind people who will help you with whatever you need.</p>
+  </div>
+
+  <div class="section" id="info">
+    <h2>Information</h2>
+    <p><b>AARAVOG</b> is the Owner of Void Core Services.</p>
+    <p>This website was made by <b>PsychopathMC</b> (MOD of "Void Core Services").</p>
+  </div>
+
+  <div class="section" id="owner">
+    <h2>OWNER</h2>
+    <p><b>.aaravog</b></p>
+  </div>
+
+  <a href="https://discord.gg/HzxbaPgF8w" class="btn" target="_blank">Join Our Discord</a>
+
+  <footer>
+    © 2025 Void Core Services | All Rights Reserved
+  </footer>
+
+  <script>
+    document.querySelector(".dots").addEventListener("click", function() {
+      document.querySelector(".menu").classList.toggle("show");
+    });
+
+    window.onclick = function(event) {
+      if (!event.target.matches('.dots')) {
+        let menu = document.querySelector(".menu");
+        if (menu.classList.contains('show')) {
+          menu.classList.remove('show');
+        }
+      }
+    }
+  </script>
+
+</body>
+</html>
